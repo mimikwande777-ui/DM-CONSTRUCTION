@@ -1,0 +1,6 @@
+{
+  "name": "DM Construction",
+  "description": "Professional general contractor services in San Gabriel, CA. Specializing in brickwork, remodels, and construction projects from the ground up.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
